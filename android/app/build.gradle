@@ -1,0 +1,50 @@
+plugins {
+    id "com.android.application"
+    id "kotlin-android"
+    // The Flutter Gradle Plugin must be applied after the Android and Kotlin Gradle plugins.
+    id "dev.flutter.flutter-gradle-plugin"
+}
+
+android {
+    namespace = "com.example.flutter_application_1"
+    compileSdk = flutter.compileSdkVersion // Flutter injects this value automatically
+    ndkVersion = flutter.ndkVersion // Ensure you have the correct NDK version installed
+
+    compileOptions {
+        sourceCompatibility = JavaVersion.VERSION_1_8
+        targetCompatibility = JavaVersion.VERSION_1_8
+    }
+
+    kotlinOptions {
+        jvmTarget = "1.8" // Set to a string as required by Gradle
+    }
+
+    defaultConfig {
+        // Specify your unique application ID
+        applicationId = "com.example.flutter_application_1"
+        minSdkVersion 23
+        targetSdk = flutter.targetSdkVersion
+        versionCode = flutter.versionCode
+        versionName = flutter.versionName
+    }
+
+    buildTypes {
+    release {
+        // Ensure minifyEnabled matches the usage of shrinkResources
+        minifyEnabled false // Disable code shrinking if you don't need it
+        shrinkResources false // Disable resource shrinking if not required
+        signingConfig signingConfigs.debug // Replace this with release signing for production
+
+        // Add Proguard files if you decide to enable code shrinking
+        proguardFiles getDefaultProguardFile("proguard-android-optimize.txt"), "proguard-rules.pro"
+        }
+    }
+}
+
+flutter {
+    // Points to the root directory of your Flutter project
+    source = "../.."
+}
+
+// Apply the Google services plugin at the bottom
+apply plugin: 'com.google.gms.google-services'

@@ -1,0 +1,76 @@
+name: flutter_application_1
+description: "A new Flutter project."
+
+publish_to: 'none' # Remove this line if you wish to publish to pub.dev
+
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.6.0
+
+dependencies:
+  flutter:
+    sdk: flutter
+  cupertino_icons: ^1.0.8
+  flutter_svg:
+  image_picker: ^1.1.2
+  google_ml_kit: ^0.19.0
+  http: ^1.2.2
+  shared_preferences: ^2.2.2
+  firebase_auth: ^5.3.4
+  google_sign_in: ^6.2.2
+  firebase_core: ^3.9.0
+  google_generative_ai: ^0.4.6
+  path_provider: ^2.0.15
+  csv: ^5.0.2
+  grouped_list: ^5.0.0
+  mailer: ^5.0.0
+  uuid: ^4.5.1
+  share_plus: ^7.0.0
+  intl: ^0.17.0
+  crypto: ^3.0.6
+ 
+
+  
+
+
+
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^5.0.0
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/barcode.png
+    - assets/ladyimage.png
+    - assets/Ellipse.svg
+    - assets/Goggle.svg
+    - assets/Phone.svg
+    - assets/Apple.svg
+    - assets/email_icon.svg
+    - assets/password_icon.svg
+    - assets/Sign_up.svg
+    - assets/Group_profile.svg
+    - assets/signout_profile.svg
+    - assets/cuida_edit-outline.svg
+    - assets/home/home.svg
+    - assets/home/save_card.svg
+    - assets/home/allcard.svg
+    - assets/home/saveconfrance.svg
+    - assets/home/Faq.svg
+    - assets/home/support.svg
+    - assets/home/side.svg
+    - assets/home/front.svg
+    - assets/home/back.svg
+    - assets/home/camera.svg
+    - assets/home/upload.svg
+    - assets/home/share.svg
+    - assets/home/view.svg
+    - assets/home/backbutton.svg
+    - assets/home/Union.svg
+    - assets/home/pluse.svg
+    - assets/home/reload.svg
+    - assets/home/profile.svg

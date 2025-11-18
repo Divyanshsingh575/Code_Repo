@@ -1,0 +1,47 @@
+{
+  "project_info": {
+    "project_number": "110960642384",
+    "project_id": "business-card-reader-3701d",
+    "storage_bucket": "business-card-reader-3701d.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:110960642384:android:91b3265cba0dd395be8455",
+        "android_client_info": {
+          "package_name": "com.example.flutter_application_1"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "110960642384-ua68v028au4bqfbtd8fv0jit2ct73sfq.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.flutter_application_1",
+            "certificate_hash": "3b2ad497720cccc2e3899d9aa307cc8188b72c96"
+          }
+        },
+        {
+          "client_id": "110960642384-a03taoq43m6hcv65nr79uunv3jvvg4cd.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDTz03ZjkrEkZ94PtKYeMRGctYosxs2jP8"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "110960642384-a03taoq43m6hcv65nr79uunv3jvvg4cd.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
